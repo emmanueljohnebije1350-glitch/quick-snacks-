@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Quick Snacks</string>
+    <string name="title_activity_main">Quick Snacks</string>
+    <string name="package_name">ng.quicksnacks.app</string>
+    <string name="custom_url_scheme">ng.quicksnacks.app</string>
+</resources>

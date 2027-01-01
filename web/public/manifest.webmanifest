@@ -1,0 +1,9 @@
+{
+  "name": "Quick Snacks",
+  "short_name": "Quick Snacks",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F5F1",
+  "theme_color": "#14261F",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

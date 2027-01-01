@@ -1,0 +1,7 @@
+{
+  "appId": "ng.quicksnacks.app",
+  "appName": "Quick Snacks",
+  "webDir": "dist",
+  "backgroundColor": "#14261F",
+  "android": { "backgroundColor": "#14261F" }
+}

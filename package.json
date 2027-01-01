@@ -1,0 +1,10 @@
+{
+  "name": "quick-snacks",
+  "private": true,
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../web && npm install",
+    "build": "cd web && npm run build",
+    "start": "cd server && npm start",
+    "test": "cd server && npm test"
+  }
+}

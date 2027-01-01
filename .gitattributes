@@ -1,0 +1,5 @@
+* text=auto
+web/android/gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
