@@ -63,7 +63,13 @@ export default function Home() {
         </div>
         {error && <p className="notice notice--bad">{error} <button className="linkbtn" onClick={reload}>Try again</button></p>}
         {loading && !data && <div className="grid">{[0, 1, 2, 3].map((i) => <div key={i} className="rcard rcard--ghost" />)}</div>}
-        {data && !list.length && (
+        {data && !list.length && !q && !cat && !openOnly && (
+          <div className="empty">
+            <p>Kitchens are joining Quick Snacks now. Check back soon.</p>
+            <Link className="btn btn--pepper" to="/signup?as=vendor">Own a kitchen? Add your restaurant</Link>
+          </div>
+        )}
+        {data && !list.length && (q || cat || openOnly) && (
           <div className="empty">
             <p>No restaurant matches that{openOnly ? " and is open now" : ""}.</p>
             <button className="btn btn--dark" onClick={() => { setCat(""); setTyped(""); setQ(""); setOpenOnly(false); }}>See every restaurant</button>
@@ -80,7 +86,7 @@ export default function Home() {
             <h2>Eat in, or feed the whole party</h2>
             <p>Book a table for up to 20 people, or order catering for birthdays, office days and owambe from 20 to 1,000 guests. The restaurant confirms by phone.</p>
           </div>
-          <ul className="booklist">
+          {bookable.length > 0 && <ul className="booklist">
             {bookable.slice(0, 6).map((r) => (
               <li key={r.id}>
                 <span className="booklist__emoji" style={{ background: r.color }} aria-hidden="true">{r.emoji}</span>
@@ -88,7 +94,7 @@ export default function Home() {
                 <Link className="btn btn--sm btn--light" to={`/book/${r.slug}`}>Book</Link>
               </li>
             ))}
-          </ul>
+          </ul>}
         </div>
       </section>
 
